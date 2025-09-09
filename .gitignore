@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.local
+
+# Go backend
+backend/go.sum
+backend/*.exe
+backend/*.test
+backend/*.out
+backend/tmp/
+
+# React frontend
+frontend/node_modules/
+frontend/build/
+frontend/.eslintcache
+frontend/npm-debug.log*
+
+# TypeScript
+frontend/*.tsbuildinfo
+
+# PostgreSQL
+*.sql~
+database/data/
+
+# Docker
+.dockerignore
+
+# AWS deployment
+aws/*.pem
+aws/task-definition-prod.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
